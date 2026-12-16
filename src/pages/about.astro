@@ -4,7 +4,7 @@ import Base from "../layouts/Base.astro";
 import profile from "../assets/profile.jpg";
 import { experience, education, certifications, community, skills } from "../data/resume";
 ---
-<Base title="About & resume" description="Athira Kamala's experience in Java, Spring Boot, microservices and cloud across IAG and Telstra.">
+<Base title="About" description="Athira Kamala's experience in Java, Spring Boot, microservices and cloud across IAG and Telstra.">
   <div class="eyebrow">about</div>
   <div class="profile">
     <Image src={profile} alt="Illustration of Athira" width={240} height={240} />
@@ -20,7 +20,7 @@ import { experience, education, certifications, community, skills } from "../dat
   <p class="sub">
     My name is pronounced <b>'Ah-thi-rah'</b> — 'ah' as in 'far', a soft 'thi' as in 'think', and 'rah' as in 'raw'.
   </p>
-
+  
   <h2>Experience</h2>
   <div class="timeline">
     {experience.map((e) => (
